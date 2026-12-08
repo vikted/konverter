@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\Практика\Конвертер_массы\bin\Debug\Конвертер_массы.exe.config
+C:\Users\User\Desktop\Практика\Конвертер_массы\bin\Debug\Конвертер_массы.exe
+C:\Users\User\Desktop\Практика\Конвертер_массы\bin\Debug\Конвертер_массы.pdb
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.Form1.resources
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.Properties.Resources.resources
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.exe
+C:\Users\User\Desktop\Практика\Конвертер_массы\obj\Debug\Конвертер_массы.pdb
